@@ -1,4 +1,4 @@
-# paper-search - OpenClaw学术论文搜索技能
+# paper-search -- OpenClaw学术论文搜索Skill
 
 [![OpenClaw Skill](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://clawhub.com)
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-green.svg)](https://www.python.org/downloads/)
