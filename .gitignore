@@ -78,4 +78,6 @@ config.json
 output/
 results/
 *.json
-*.md
+# 排除临时markdown文件，但保留重要的文档文件
+temp_*.md
+test_*.md
