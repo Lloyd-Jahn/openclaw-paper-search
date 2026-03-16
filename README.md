@@ -284,12 +284,6 @@ python -m pytest tests/
 - [Crossref API](https://www.crossref.org/) - 提供DOI解析服务
 - [OpenClaw](https://openclaw.ai) - 提供技能框架
 
-## 📞 支持
-
-- 报告问题: [GitHub Issues](https://github.com/yourusername/paper-search/issues)
-- 讨论交流: [OpenClaw Discord](https://discord.gg/clawd)
-- 文档: [Wiki](https://github.com/yourusername/paper-search/wiki)
-
 ---
 
 **Happy researching!** 🎓📚
