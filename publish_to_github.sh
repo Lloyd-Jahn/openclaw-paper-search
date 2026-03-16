@@ -176,10 +176,16 @@ setup_github_repo() {
     else
         log_warning "GitHub CLI未安装，使用API创建仓库..."
         
-        read -p "请输入GitHub个人访问令牌 (需要repo权限): " github_token
-        if [[ -z "$github_token" ]]; then
-            log_error "需要GitHub个人访问令牌"
-            exit 1
+        # 优先使用环境变量中的令牌
+        if [[ -n "$GITHUB_TOKEN" ]]; then
+            log_info "使用环境变量中的GITHUB_TOKEN"
+            github_token="$GITHUB_TOKEN"
+        else
+            read -p "请输入GitHub个人访问令牌 (需要repo权限): " github_token
+            if [[ -z "$github_token" ]]; then
+                log_error "需要GitHub个人访问令牌"
+                exit 1
+            fi
         fi
         
         # 使用API创建仓库
